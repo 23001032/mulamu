@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Mulamuleli Mpfumba</title>
+    <!-- Google Fonts: Cormorant Garamond (poetic serif) & Montserrat (clean sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Typography */
+        .font-poetic {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+        .font-clean {
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        /* Golden Hour Sunset & Soft Watercolor Sky Background */
+        body {
+            background: linear-gradient(180deg, #a9b3d6 0%, #e8b4bc 38%, #f5cda7 70%, #f7dfc6 100%);
+            min-height: 100vh;
+            color: #3d2c35;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Slow-Moving Watercolor Aurora / Sunlight Glow */
+        .sunlight-aurora {
+            position: fixed;
+            inset: -25%;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(ellipse at 25% 25%, rgba(255, 240, 220, 0.55) 0%, rgba(255, 240, 220, 0) 55%),
+                radial-gradient(ellipse at 75% 35%, rgba(232, 180, 188, 0.45) 0%, rgba(232, 180, 188, 0) 55%),
+                radial-gradient(ellipse at 50% 75%, rgba(245, 205, 167, 0.6) 0%, rgba(245, 205, 167, 0) 60%);
+            filter: blur(42px);
+            animation: driftAurora 18s ease-in-out infinite alternate;
+        }
+
+        @keyframes driftAurora {
+            0% {
+                transform: translate(-3%, -2%) scale(1);
+            }
+            50% {
+                transform: translate(3%, 2%) scale(1.06);
+            }
+            100% {
+                transform: translate(-2%, 3%) scale(1.03);
+            }
+        }
+
+        /* Translucent Bokeh Light Orbs */
+        .bokeh-orb {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            background: radial-gradient(circle, rgba(255, 250, 240, 0.65) 0%, rgba(255, 232, 205, 0.25) 55%, rgba(255, 232, 205, 0) 75%);
+            animation: floatBokeh var(--drift-duration) ease-in-out infinite;
+            z-index: 0;
+        }
+
+        @keyframes floatBokeh {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+                opacity: var(--max-opacity);
+            }
+            50% {
+                transform: translate(var(--drift-x), var(--drift-y)) scale(1.12);
+                opacity: calc(var(--max-opacity) * 0.6);
+            }
+        }
+
+        /* Delicate Drifting Petals / Golden Motes */
+        .petal {
+            position: fixed;
+            top: -30px;
+            pointer-events: none;
+            z-index: 0;
+            border-radius: 70% 10% 70% 10%;
+            background: linear-gradient(135deg, rgba(255, 245, 238, 0.85) 0%, rgba(232, 180, 188, 0.55) 100%);
+            box-shadow: 0 2px 8px rgba(186, 130, 130, 0.12);
+            animation: driftPetal var(--fall-duration) linear infinite;
+        }
+
+        .golden-mote {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 0;
+            background: radial-gradient(circle, rgba(255, 236, 185, 0.95) 0%, rgba(232, 186, 112, 0.45) 55%, rgba(232, 186, 112, 0) 80%);
+            animation: shimmerMote var(--mote-duration) ease-in-out infinite;
+        }
+
+        @keyframes driftPetal {
+            0% {
+                transform: translateY(-5vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            12% {
+                opacity: 0.78;
+            }
+            88% {
+                opacity: 0.72;
+            }
+            100% {
+                transform: translateY(108vh) translateX(var(--sway-x)) rotate(var(--spin-deg));
+                opacity: 0;
+            }
+        }
+
+        @keyframes shimmerMote {
+            0%, 100% {
+                transform: translateY(0) scale(0.9);
+                opacity: 0.25;
+            }
+            50% {
+                transform: translateY(-18px) scale(1.25);
+                opacity: 0.85;
+            }
+        }
+
+        /* Pulsing Golden Sun / Petal Emblem */
+        .sun-emblem {
+            position: relative;
+            animation: gentlePulse 4.5s ease-in-out infinite;
+        }
+
+        @keyframes gentlePulse {
+            0%, 100% {
+                transform: scale(0.97);
+                filter: drop-shadow(0 6px 18px rgba(217, 152, 92, 0.28));
+            }
+            50% {
+                transform: scale(1.04);
+                filter: drop-shadow(0 10px 26px rgba(217, 152, 92, 0.45));
+            }
+        }
+
+        /* Frosted White-Ivory Glassmorphic Keepsake Card */
+        .keepsake-card {
+            background: rgba(255, 252, 248, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(216, 174, 126, 0.45);
+            box-shadow:
+                0 22px 55px rgba(124, 82, 88, 0.14),
+                0 6px 18px rgba(168, 118, 96, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.85);
+        }
+
+        .keepsake-inner-frame {
+            border: 1px solid rgba(216, 174, 126, 0.25);
+        }
+
+        /* Soft Rounded Primary Button */
+        .btn-primary {
+            background: linear-gradient(135deg, #d89b72 0%, #c07b73 100%);
+            color: #fffaf5;
+            box-shadow: 0 8px 22px rgba(186, 118, 108, 0.28);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(186, 118, 108, 0.38);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.97);
+        }
+
+        .btn-primary:focus-visible,
+        .btn-subtle:focus-visible,
+        .progress-dot:focus-visible {
+            outline: 2px solid #9f6062;
+            outline-offset: 3px;
+        }
+
+        /* Subtle Text / Restart Button */
+        .btn-subtle {
+            background: rgba(255, 252, 248, 0.55);
+            color: #5b434d;
+            border: 1px solid rgba(196, 146, 126, 0.45);
+            transition: all 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .btn-subtle:hover {
+            background: rgba(255, 252, 248, 0.85);
+            color: #3d2c35;
+            border-color: rgba(176, 122, 108, 0.65);
+        }
+
+        /* Portrait 9:16 Frosted-Glass Video Frame */
+        .video-frame {
+            position: relative;
+            width: 100%;
+            max-width: 220px;
+            aspect-ratio: 9 / 16;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            background: rgba(255, 252, 248, 0.45);
+            border: 1.5px solid rgba(255, 250, 244, 0.85);
+            box-shadow:
+                0 18px 42px rgba(124, 82, 88, 0.22),
+                0 0 28px rgba(242, 196, 141, 0.35),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        }
+
+        @media (min-width: 640px) {
+            .video-frame {
+                max-width: 245px;
+            }
+        }
+
+        .video-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Sleek Sound On/Off Corner Toggle */
+        .sound-toggle {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.4rem 0.7rem;
+            border-radius: 9999px;
+            background: rgba(61, 44, 53, 0.45);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 250, 244, 0.45);
+            color: #fffaf5;
+            font-size: 0.65rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.25s ease, transform 0.2s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .sound-toggle:hover {
+            background: rgba(61, 44, 53, 0.65);
+        }
+
+        .sound-toggle:active {
+            transform: scale(0.95);
+        }
+
+        /* Fallback Placeholder if mulamuleli.mp4 isn't in the same folder yet */
+        .video-fallback {
+            position: absolute;
+            inset: 0;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            text-align: center;
+            background: linear-gradient(160deg, rgba(255, 248, 240, 0.85) 0%, rgba(242, 210, 206, 0.72) 55%, rgba(245, 205, 167, 0.75) 100%);
+            color: #5b434d;
+        }
+
+        .video-fallback.is-visible {
+            display: flex;
+        }
+
+        /* Smooth Fade/Slide Step Transitions */
+        .step-panel {
+            position: absolute;
+            width: 100%;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(20px) scale(0.985);
+            transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .step-panel.is-active {
+            position: relative;
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0) scale(1);
+        }
+
+        .step-panel.is-exiting {
+            transform: translateY(-16px) scale(0.985);
+            opacity: 0;
+        }
+
+        /* Progress Indicator Dots */
+        .progress-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: rgba(112, 76, 84, 0.24);
+            border: 1px solid rgba(255, 250, 244, 0.65);
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .progress-dot.is-current {
+            width: 24px;
+            background: linear-gradient(90deg, #d89b72, #b86f73);
+            border-color: rgba(255, 250, 244, 0.9);
+            box-shadow: 0 2px 10px rgba(184, 111, 115, 0.35);
+        }
+    </style>
+</head>
+<body class="font-clean relative flex flex-col items-center justify-center min-h-screen px-4 py-10 selection:bg-rose-200 selection:text-[#3d2c35]">
+
+    <!-- Watercolor Sunlight Aurora Layer -->
+    <div class="sunlight-aurora" aria-hidden="true"></div>
+    <!-- Floating Bokeh, Petals & Golden Motes Layer -->
+    <div id="atmosphere-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true"></div>
+
+    <!-- Main Centered Experience -->
+    <main class="relative z-10 w-full max-w-lg flex flex-col items-center justify-center">
+
+        <div class="relative w-full flex items-center justify-center min-h-[390px]">
+
+            <!-- =========================================
+                 STEP 0: INTRO SCREEN
+                 ========================================= -->
+            <section id="step-0" class="step-panel is-active w-full" aria-label="Introduction">
+                <article class="keepsake-card rounded-3xl p-2.5 sm:p-3.5 w-full">
+                    <div class="keepsake-inner-frame rounded-2xl px-6 py-8 sm:px-10 sm:py-10 flex flex-col items-center text-center">
+
+                        <h1 class="font-poetic text-3xl sm:text-4xl text-[#3d2c35] font-medium tracking-wide mb-2">
+                            For Mulamuleli Mpfumba
+                        </h1>
+
+                        <p class="font-poetic italic text-lg sm:text-xl text-[#634852] mb-6 max-w-xs sm:max-w-sm leading-relaxed">
+                            Just something quiet I wanted you to know…
+                        </p>
+
+                        <!-- Portrait 9:16 Frosted-Glass Video Frame -->
+                        <div class="video-frame mb-7">
+                            <video
+                                id="intro-video"
+                                src="mulamuleli.mp4"
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                preload="auto"
+                                aria-label="Video clip of Mulamuleli Mpfumba"
+                            ></video>
+
+                            <!-- Sleek Sound On / Off Toggle -->
+                            <button
+                                type="button"
+                                id="sound-toggle"
+                                class="sound-toggle"
+                                aria-pressed="false"
+                                aria-label="Toggle video sound"
+                            >
+                                <svg id="icon-muted" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <line x1="23" y1="9" x2="17" y2="15"></line>
+                                    <line x1="17" y1="9" x2="23" y2="15"></line>
+                                </svg>
+                                <svg id="icon-sound" class="w-3.5 h-3.5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                                </svg>
+                                <span id="sound-label">Sound Off</span>
+                            </button>
+
+                            <!-- Gentle Fallback Placeholder if video file is missing -->
+                            <div id="video-fallback" class="video-fallback">
+                                <div class="sun-emblem mb-4" aria-hidden="true">
+                                    <svg class="w-12 h-12" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <defs>
+                                            <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+                                                <stop offset="0%" stop-color="#fff9eb" />
+                                                <stop offset="55%" stop-color="#f2c48d" />
+                                                <stop offset="100%" stop-color="#d98e7c" />
+                                            </radialGradient>
+                                        </defs>
+                                        <circle cx="40" cy="40" r="18" fill="url(#sunCore)" stroke="rgba(255,255,255,0.85)" stroke-width="1.5" />
+                                        <circle cx="40" cy="40" r="26" stroke="rgba(216,155,114,0.45)" stroke-width="1" stroke-dasharray="2 4" />
+                                    </svg>
+                                </div>
+                                <p class="font-poetic italic text-lg text-[#4a353e] leading-snug mb-1.5">
+                                    Mulamuleli
+                                </p>
+                                <p class="font-clean text-[0.65rem] tracking-wider uppercase text-[#826368]/85 leading-relaxed">
+                                    Place <span class="font-medium text-[#6e464d]">mulamuleli.mp4</span> next to this file to play
+                                </p>
+                            </div>
+                        </div>
+
+                        <button
+                            type="button"
+                            data-goto="1"
+                            class="btn-primary px-10 py-3.5 rounded-full text-xs sm:text-sm tracking-[0.18em] uppercase font-medium cursor-pointer"
+                        >
+                            Open Keepsake
+                        </button>
+                    </div>
+                </article>
+            </section>
+
+            <!-- =========================================
+                 STEP 1: CARD 1 — APPRECIATION
+                 ========================================= -->
+            <section id="step-1" class="step-panel w-full" aria-label="I. Appreciation">
+                <article class="keepsake-card rounded-3xl p-2.5 sm:p-3.5 w-full">
+                    <div class="keepsake-inner-frame rounded-2xl px-6 py-10 sm:px-10 sm:py-12 flex flex-col items-center text-center">
+
+                        <span class="text-[0.7rem] tracking-[0.26em] uppercase text-[#9c6966] font-medium mb-6">
+                            I. Appreciation
+                        </span>
+
+                        <!-- Minimal Golden Divider -->
+                        <div class="flex items-center gap-3 mb-7 opacity-75" aria-hidden="true">
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#c98878]"></span>
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                        </div>
+
+                        <p class="font-poetic text-[1.4rem] sm:text-[1.6rem] leading-[1.7] text-[#3d2c35] max-w-md mb-10">
+                            Mulamuleli, I just wanted to take a moment to tell you how much you are appreciated. Even as life shifts and things change, the impact you’ve had and what you’ve meant to me are deeply real.
+                        </p>
+
+                        <button
+                            type="button"
+                            data-goto="2"
+                            class="btn-primary px-10 py-3.5 rounded-full text-xs sm:text-sm tracking-[0.18em] uppercase font-medium cursor-pointer"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </article>
+            </section>
+
+            <!-- =========================================
+                 STEP 2: CARD 2 — LOVE & CARE
+                 ========================================= -->
+            <section id="step-2" class="step-panel w-full" aria-label="II. Always Sincere">
+                <article class="keepsake-card rounded-3xl p-2.5 sm:p-3.5 w-full">
+                    <div class="keepsake-inner-frame rounded-2xl px-6 py-10 sm:px-10 sm:py-12 flex flex-col items-center text-center">
+
+                        <span class="text-[0.7rem] tracking-[0.26em] uppercase text-[#9c6966] font-medium mb-6">
+                            II. Always Sincere
+                        </span>
+
+                        <!-- Minimal Golden Divider -->
+                        <div class="flex items-center gap-3 mb-7 opacity-75" aria-hidden="true">
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#c98878]"></span>
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                        </div>
+
+                        <p class="font-poetic text-[1.4rem] sm:text-[1.6rem] leading-[1.7] text-[#3d2c35] max-w-md mb-10">
+                            I still care about you and love you more than words usually manage to say. There’s no pressure here and no expectation — just honesty from a heart that genuinely values you.
+                        </p>
+
+                        <button
+                            type="button"
+                            data-goto="3"
+                            class="btn-primary px-10 py-3.5 rounded-full text-xs sm:text-sm tracking-[0.18em] uppercase font-medium cursor-pointer"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </article>
+            </section>
+
+            <!-- =========================================
+                 STEP 3: CARD 3 — AN OPEN DOOR
+                 ========================================= -->
+            <section id="step-3" class="step-panel w-full" aria-label="III. Whenever You Need Me">
+                <article class="keepsake-card rounded-3xl p-2.5 sm:p-3.5 w-full">
+                    <div class="keepsake-inner-frame rounded-2xl px-6 py-10 sm:px-10 sm:py-12 flex flex-col items-center text-center">
+
+                        <span class="text-[0.7rem] tracking-[0.26em] uppercase text-[#9c6966] font-medium mb-6">
+                            III. Whenever You Need Me
+                        </span>
+
+                        <!-- Minimal Golden Divider -->
+                        <div class="flex items-center gap-3 mb-7 opacity-75" aria-hidden="true">
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#c98878]"></span>
+                            <span class="w-8 h-[1px] bg-[#cfa17c]"></span>
+                        </div>
+
+                        <p class="font-poetic text-[1.35rem] sm:text-[1.55rem] leading-[1.7] text-[#3d2c35] max-w-md mb-10">
+                            Please know you never have to hesitate to reach out. If you ever need help with anything, someone to talk to, or just a quiet listening ear, I am always available for you. You always have the right to text me whenever you need anything.
+                        </p>
+
+                        <button
+                            type="button"
+                            data-goto="4"
+                            class="btn-primary px-10 py-3.5 rounded-full text-xs sm:text-sm tracking-[0.18em] uppercase font-medium cursor-pointer"
+                        >
+                            Finish
+                        </button>
+                    </div>
+                </article>
+            </section>
+
+            <!-- =========================================
+                 STEP 4: FINAL CLOSING SCREEN
+                 ========================================= -->
+            <section id="step-4" class="step-panel w-full" aria-label="Closing Note">
+                <article class="keepsake-card rounded-3xl p-2.5 sm:p-3.5 w-full">
+                    <div class="keepsake-inner-frame rounded-2xl px-6 py-12 sm:px-10 sm:py-14 flex flex-col items-center text-center">
+
+                        <!-- Soft Golden Heart / Sparkle Divider -->
+                        <div class="flex items-center gap-3 mb-8" aria-hidden="true">
+                            <span class="w-10 h-[1px] bg-[#d4a37f]/70"></span>
+                            <svg class="w-4 h-4 text-[#c98878]" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                            <span class="w-10 h-[1px] bg-[#d4a37f]/70"></span>
+                        </div>
+
+                        <p class="font-poetic italic text-[1.5rem] sm:text-[1.75rem] leading-[1.68] text-[#3d2c35] max-w-md mb-10">
+                            No need to reply unless you want to. Just wanted you to know, Mulamuleli Mpfumba.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 w-full">
+                            <button
+                                type="button"
+                                id="btn-rewatch-sound"
+                                class="btn-primary w-full sm:w-auto px-7 py-3.5 rounded-full text-xs tracking-[0.16em] uppercase font-medium cursor-pointer"
+                            >
+                                Watch Video With Sound
+                            </button>
+
+                            <button
+                                type="button"
+                                data-goto="0"
+                                class="btn-subtle w-full sm:w-auto px-7 py-3.5 rounded-full text-xs tracking-[0.16em] uppercase font-medium cursor-pointer"
+                            >
+                                Read again
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+        </div>
+
+        <!-- Subtle Progress Indicator Dots -->
+        <nav class="mt-8 flex items-center justify-center gap-2.5" aria-label="Card progress">
+            <button type="button" class="progress-dot is-current" data-goto="0" aria-label="Intro screen"></button>
+            <button type="button" class="progress-dot" data-goto="1" aria-label="Card I: Appreciation"></button>
+            <button type="button" class="progress-dot" data-goto="2" aria-label="Card II: Always Sincere"></button>
+            <button type="button" class="progress-dot" data-goto="3" aria-label="Card III: Whenever You Need Me"></button>
+            <button type="button" class="progress-dot" data-goto="4" aria-label="Closing note"></button>
+        </nav>
+
+    </main>
+
+    <script>
+        (function () {
+            const atmosphereLayer = document.getElementById('atmosphere-layer');
+            const steps = [
+                document.getElementById('step-0'),
+                document.getElementById('step-1'),
+                document.getElementById('step-2'),
+                document.getElementById('step-3'),
+                document.getElementById('step-4')
+            ];
+            const dots = document.querySelectorAll('.progress-dot');
+            const introVideo = document.getElementById('intro-video');
+            const soundToggle = document.getElementById('sound-toggle');
+            const soundLabel = document.getElementById('sound-label');
+            const iconMuted = document.getElementById('icon-muted');
+            const iconSound = document.getElementById('icon-sound');
+            const videoFallback = document.getElementById('video-fallback');
+            const btnRewatchSound = document.getElementById('btn-rewatch-sound');
+            let currentStep = 0;
+
+            /* -----------------------------------------
+               Video Sound Toggle & Fallback Handling
+               ----------------------------------------- */
+            function updateSoundUI(isMuted) {
+                soundLabel.textContent = isMuted ? 'Sound Off' : 'Sound On';
+                soundToggle.setAttribute('aria-pressed', String(!isMuted));
+                iconMuted.classList.toggle('hidden', !isMuted);
+                iconSound.classList.toggle('hidden', isMuted);
+            }
+
+            if (introVideo) {
+                introVideo.addEventListener('error', () => {
+                    videoFallback.classList.add('is-visible');
+                    soundToggle.style.display = 'none';
+                });
+
+                soundToggle.addEventListener('click', () => {
+                    const willMute = !introVideo.muted;
+                    introVideo.muted = willMute;
+                    updateSoundUI(willMute);
+                    if (!willMute) {
+                        introVideo.play().catch(() => {});
+                    }
+                });
+            }
+
+            if (btnRewatchSound) {
+                btnRewatchSound.addEventListener('click', () => {
+                    goToStep(0);
+                    if (introVideo && !videoFallback.classList.contains('is-visible')) {
+                        introVideo.currentTime = 0;
+                        introVideo.muted = false;
+                        updateSoundUI(false);
+                        introVideo.play().catch(() => {});
+                    }
+                });
+            }
+
+            /* -----------------------------------------
+               1. Create Bokeh Orbs, Petals & Golden Motes
+               ----------------------------------------- */
+            function createAtmosphere() {
+                const isMobile = window.innerWidth < 640;
+
+                // Soft translucent bokeh light orbs
+                const orbCount = isMobile ? 7 : 12;
+                for (let i = 0; i < orbCount; i++) {
+                    const orb = document.createElement('div');
+                    orb.className = 'bokeh-orb';
+                    const size = Math.random() * 110 + 55;
+                    orb.style.width = `${size}px`;
+                    orb.style.height = `${size}px`;
+                    orb.style.left = `${Math.random() * 100}%`;
+                    orb.style.top = `${Math.random() * 100}%`;
+                    orb.style.setProperty('--max-opacity', (Math.random() * 0.35 + 0.2).toFixed(2));
+                    orb.style.setProperty('--drift-duration', `${(Math.random() * 10 + 12).toFixed(1)}s`);
+                    orb.style.setProperty('--drift-x', `${(Math.random() * 50 - 25).toFixed(0)}px`);
+                    orb.style.setProperty('--drift-y', `${(Math.random() * 50 - 25).toFixed(0)}px`);
+                    orb.style.animationDelay = `${(Math.random() * 6).toFixed(1)}s`;
+                    atmosphereLayer.appendChild(orb);
+                }
+
+                // Delicate drifting petals
+                const petalCount = isMobile ? 10 : 18;
+                for (let i = 0; i < petalCount; i++) {
+                    const petal = document.createElement('div');
+                    petal.className = 'petal';
+                    const size = Math.random() * 8 + 7;
+                    petal.style.width = `${size}px`;
+                    petal.style.height = `${size * 1.35}px`;
+                    petal.style.left = `${Math.random() * 100}%`;
+                    petal.style.setProperty('--fall-duration', `${(Math.random() * 10 + 13).toFixed(1)}s`);
+                    petal.style.setProperty('--sway-x', `${(Math.random() * 120 - 60).toFixed(0)}px`);
+                    petal.style.setProperty('--spin-deg', `${(Math.random() * 320 - 160).toFixed(0)}deg`);
+                    petal.style.animationDelay = `${(Math.random() * 14).toFixed(1)}s`;
+                    atmosphereLayer.appendChild(petal);
+                }
+
+                // Tiny shimmering golden motes
+                const moteCount = isMobile ? 14 : 24;
+                for (let i = 0; i < moteCount; i++) {
+                    const mote = document.createElement('div');
+                    mote.className = 'golden-mote';
+                    const size = Math.random() * 3.5 + 2;
+                    mote.style.width = `${size}px`;
+                    mote.style.height = `${size}px`;
+                    mote.style.left = `${Math.random() * 100}%`;
+                    mote.style.top = `${Math.random() * 100}%`;
+                    mote.style.setProperty('--mote-duration', `${(Math.random() * 4 + 3.5).toFixed(1)}s`);
+                    mote.style.animationDelay = `${(Math.random() * 5).toFixed(1)}s`;
+                    atmosphereLayer.appendChild(mote);
+                }
+            }
+
+            /* -----------------------------------------
+               2. Smooth Step Navigation
+               ----------------------------------------- */
+            function goToStep(targetIndex) {
+                if (targetIndex === currentStep || targetIndex < 0 || targetIndex >= steps.length) {
+                    return;
+                }
+
+                const outgoing = steps[currentStep];
+                const incoming = steps[targetIndex];
+
+                outgoing.classList.remove('is-active');
+                outgoing.classList.add('is-exiting');
+
+                dots.forEach((dot, idx) => {
+                    dot.classList.toggle('is-current', idx === targetIndex);
+                });
+
+                setTimeout(() => {
+                    outgoing.classList.remove('is-exiting');
+                    incoming.classList.add('is-active');
+                    currentStep = targetIndex;
+                }, 100);
+            }
+
+            /* -----------------------------------------
+               3. Wire Up Buttons & Progress Dots
+               ----------------------------------------- */
+            document.querySelectorAll('[data-goto]').forEach((el) => {
+                el.addEventListener('click', () => {
+                    const targetIdx = parseInt(el.getAttribute('data-goto'), 10);
+                    goToStep(targetIdx);
+                });
+            });
+
+            createAtmosphere();
+        })();
+    </script>
+</body>
+</html>
